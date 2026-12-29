@@ -59,6 +59,57 @@ export const projectDetails: Record<string, ProjectDetailData> = {
     ],
   },
 
+  minimii: {
+    slug: 'minimii',
+    bannerMediaId: 'minimii-poster',
+    screenshotIds: ['minimii-example'],
+    colorTheme: [
+      { name: 'Sky', hex: '#eff8ff' },
+      { name: 'Ink', hex: '#20324d' },
+      { name: 'Coral', hex: '#ff806b' },
+      { name: 'Blue', hex: '#387fe8' },
+    ],
+    stackGroups: [
+      { label: 'Frontend', items: ['React', 'Vite', 'Responsive CSS'] },
+      { label: 'Experience', items: ['Photo upload', 'Character preview', 'Gift concept'] },
+    ],
+    highlights: [
+      'A responsive, product-led website showcasing personalised character previews.',
+      'Photo-upload and individual or pet character journeys.',
+      'Gift concepts and planned figurine size guidance.',
+      'Digital previews are available to explore; physical printing and checkout are future work.',
+    ],
+    role: 'Product Developer',
+    client: 'Personal Product',
+    duration: 'Ongoing',
+  },
+
+  'halden-yard': {
+    slug: 'halden-yard',
+    bannerMediaId: 'halden-yard-banner',
+    screenshotIds: ['halden-yard-poster', 'halden-yard-interior'],
+    colorTheme: [
+      { name: 'Paper', hex: '#faf9f5' },
+      { name: 'Ink', hex: '#142f2e' },
+      { name: 'Brick', hex: '#9b4326' },
+      { name: 'Water', hex: '#236b65' },
+    ],
+    stackGroups: [
+      { label: 'Frontend', items: ['React', 'Vite'] },
+      { label: '3D & Maps', items: ['Three.js', 'React Three Fiber', 'Leaflet'] },
+      { label: 'Deploy', items: ['GitHub Pages'] },
+    ],
+    highlights: [
+      'Interactive floor and apartment selection with sample availability and pricing.',
+      'Property details, layouts and an interactive 3D interior experience.',
+      'Demo quote and reservation workflow with browser-local state.',
+      'A fictional development built to demonstrate the buyer journey, not a live property-sales service.',
+    ],
+    role: 'Product Developer',
+    client: 'Personal Demonstrator',
+    duration: 'Ongoing',
+  },
+
   pitchghost: {
     slug: 'pitchghost',
     bannerMediaId: 'pitchghost-poster',
