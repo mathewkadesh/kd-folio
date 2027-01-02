@@ -57,6 +57,15 @@
   }
 }
 
+/* ── Hero title: one red light sweep, timed to the key light in the trailer ── */
+@keyframes hero-letter-sweep {
+  0%, 100% { color: #fff; text-shadow: none; }
+  40%      { color: #E50914; text-shadow: 0 0 0.35em rgba(229, 9, 20, 0.8); }
+}
+.hero-letter {
+  animation: hero-letter-sweep 0.9s ease-in-out 1 backwards;
+}
+
 /* ── Print styles ── */
 @media print {
   body {

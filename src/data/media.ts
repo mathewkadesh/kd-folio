@@ -28,7 +28,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'aptira-poster': {
     id: 'aptira-poster',
-    src: '/images/aptira-poster.png',
+    src: '/images/aptira-poster.webp',
     alt: 'Aptira — "See how ready you are for the job you want" — live readiness score dashboard',
     ratio: '16:9',
     purpose: 'Project card poster for Aptira on the Projects page and Landing featured row',
@@ -212,7 +212,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'pitchghost-poster': {
     id: 'pitchghost-poster',
-    src: '/images/pitchghost-poster.png',
+    src: '/images/pitchghost-poster.webp',
     alt: 'PitchGhost — founder intelligence dashboard with pitch confidence index and VC firm dossiers',
     ratio: '16:9',
     purpose: 'Project card poster and detail banner for PitchGhost',
@@ -220,7 +220,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'flood-poster': {
     id: 'flood-poster',
-    src: '/images/flood-poster.png',
+    src: '/images/flood-poster.webp',
     alt: 'Flood Monitoring Tool — real-time risk visualisation dashboard',
     ratio: '16:9',
     purpose: 'Project card poster for Flood Monitoring Tool',
@@ -244,7 +244,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'faithconnect-poster': {
     id: 'faithconnect-poster',
-    src: '/images/faithconnect-poster.png',
+    src: '/images/faithconnect-poster.webp',
     alt: 'Faith Heroes — Every Story. A Sacred Gift. Handcrafted Bible story gift boxes',
     ratio: '16:9',
     purpose: 'Project card poster for Faith Heroes',
@@ -276,7 +276,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'lumino-poster': {
     id: 'lumino-poster',
-    src: '/images/lumino-poster.png',
+    src: '/images/lumino-poster.webp',
     alt: 'Lumino — LED window displays for Bristol\'s independents',
     ratio: '16:9',
     purpose: 'Project card poster for Lumino on the Projects page and Landing featured row',
@@ -300,7 +300,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'pappu-dosa-poster': {
     id: 'pappu-dosa-poster',
-    src: '/images/pappu-dosa-poster.png',
+    src: '/images/pappu-dosa-poster.webp',
     alt: 'Pappu Dosa — Crispy dosas, Big South Indian flavour, Bristol-made hero section',
     ratio: '16:9',
     purpose: 'Project card poster for Pappu Dosa on the Projects page and Landing featured row',
@@ -340,7 +340,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'aos-signals-poster': {
     id: 'aos-signals-poster',
-    src: '/images/aos-signals-poster.png',
+    src: '/images/aos-signals-poster.webp',
     alt: 'AO Signals — "Learn the strategy. Understand the market." founder-led hero section',
     ratio: '16:9',
     purpose: 'Project card poster for AO Signals on the Projects page and Landing featured row',
@@ -380,7 +380,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'zion-church-poster': {
     id: 'zion-church-poster',
-    src: '/images/zion-church-poster.png',
+    src: '/images/zion-church-poster.webp',
     alt: 'Zion Revival Church Bristol — "A place to meet Jesus and belong" hero section',
     ratio: '16:9',
     purpose: 'Project card poster for Zion Revival Church on the Projects page and Landing featured row',
@@ -420,7 +420,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'note-translator-poster': {
     id: 'note-translator-poster',
-    src: '/images/note-translator-poster.png',
+    src: '/images/note-translator-poster.webp',
     alt: 'Note Translator — phrasebook home menu, add-phrase, and splash screens',
     ratio: '16:9',
     purpose: 'Project card poster for Note Translator on the Projects page',
@@ -468,7 +468,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'employee-registration-poster': {
     id: 'employee-registration-poster',
-    src: '/images/employee-registration-poster.png',
+    src: '/images/employee-registration-poster.webp',
     alt: 'Employee Registration — employee list, details form, and new employee screens',
     ratio: '16:9',
     purpose: 'Project card poster for Employee Registration on the Projects page',
@@ -516,7 +516,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'doctor-appointment-poster': {
     id: 'doctor-appointment-poster',
-    src: '/images/doctor-appointment-poster.png',
+    src: '/images/doctor-appointment-poster.webp',
     alt: 'Doctor Appointment — welcome screen, map booking, and appointments list',
     ratio: '16:9',
     purpose: 'Project card poster for Doctor Appointment on the Projects page',
@@ -580,7 +580,7 @@ export const mediaMap: Record<string, MediaEntry> = {
   },
   'firestore-maps-toolkit-poster': {
     id: 'firestore-maps-toolkit-poster',
-    src: '/images/firestore-maps-toolkit-poster.png',
+    src: '/images/firestore-maps-toolkit-poster.webp',
     alt: 'Firestore & Maps Toolkit — Cloud Firestore console, form demo, and Google Maps view',
     ratio: '16:9',
     purpose: 'Project card poster for Firestore & Maps Toolkit on the Projects page',

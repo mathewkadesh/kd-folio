@@ -1,6 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { Routes, Route, Navigate } from 'react-router-dom'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence, MotionConfig } from 'framer-motion'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 
@@ -27,6 +27,7 @@ function PageLoader() {
 
 export default function App() {
   return (
+    <MotionConfig reducedMotion="user">
     <div className="flex flex-col min-h-screen bg-ink">
       <Navbar />
       <main className="flex-1">
@@ -58,5 +59,6 @@ export default function App() {
       </main>
       <Footer />
     </div>
+    </MotionConfig>
   )
 }
