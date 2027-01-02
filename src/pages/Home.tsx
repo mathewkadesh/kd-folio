@@ -4,7 +4,8 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Download, Github, Linkedin, Mail, Play } from 'lucide-react'
 import { fadeUp, stagger } from '@/lib/motion'
 import HeroTrailer from '@/components/HeroTrailer'
-import AboutPortrait from '@/components/AboutPortrait'
+import AboutBackdrop from '@/components/AboutBackdrop'
+import PhotoShuffle from '@/components/PhotoShuffle'
 import ProjectTile from '@/components/ProjectTile'
 import SiteWall from '@/components/SiteWall'
 import { projects } from '@/data/projects'
@@ -198,14 +199,14 @@ export default function Home() {
 
       {/* ── INTRO BLURB ── */}
       <section className="relative overflow-clip lg:min-h-[90vh] lg:flex lg:items-center lg:py-24">
-        <AboutPortrait />
-        <div className="relative z-10 mx-auto -mt-24 w-full max-w-7xl px-4 pb-20 sm:px-6 lg:mt-0 lg:pb-0">
+        <AboutBackdrop />
+        <div className="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-16 px-4 pb-20 pt-24 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:gap-20 lg:py-0">
           <motion.div
             variants={stagger(0.08)}
             initial="hidden"
             whileInView="show"
             viewport={{ once: true }}
-            className="max-w-xl"
+            className="order-last max-w-xl lg:order-none"
           >
             <motion.p variants={fadeUp} className="text-xs font-mono text-muted/70 tracking-widest uppercase mb-4">
               About
@@ -233,6 +234,7 @@ export default function Home() {
               </Link>
             </motion.div>
           </motion.div>
+          <PhotoShuffle />
         </div>
       </section>
 
