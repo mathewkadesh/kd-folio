@@ -1,0 +1,1 @@
+import{k as i,o as n}from"./index-B1v1l3Hm.js";function a({className:t,intensity:o="medium"}){const e={subtle:"opacity-40",medium:"opacity-60",strong:"opacity-80"};return i.jsx("div",{"aria-hidden":"true",className:n("pointer-events-none absolute inset-x-0 top-0 h-64","bg-glow-section",e[o],t)})}export{a as S};
