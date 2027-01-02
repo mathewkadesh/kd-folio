@@ -125,6 +125,47 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── INTRO BLURB ── */}
+      <section className="relative overflow-clip lg:min-h-[90vh] lg:flex lg:items-center lg:py-24">
+        <AboutBackdrop />
+        <div className="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-16 px-4 pb-20 pt-24 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:gap-20 lg:py-0">
+          <motion.div
+            variants={stagger(0.08)}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true }}
+            className="order-last max-w-xl lg:order-none"
+          >
+            <motion.p variants={fadeUp} className="text-xs font-mono text-muted/70 tracking-widest uppercase mb-4">
+              About
+            </motion.p>
+            <motion.h2 variants={fadeUp} className="font-display font-bold text-3xl sm:text-4xl text-text mb-6 leading-tight">
+              Hi, I'm Mathew —<br />I build things that ship.
+            </motion.h2>
+            <motion.p variants={fadeUp} className="text-muted text-base sm:text-lg leading-relaxed mb-8">
+              Bristol-based full-stack engineer and AI developer with an MSc in Advanced Computer Science.
+              I build production AI-powered products end-to-end — from database schema through API layer
+              to polished React frontend. Currently open to remote engineering roles worldwide.
+            </motion.p>
+            <motion.div variants={fadeUp} className="flex flex-wrap gap-3">
+              <Link
+                to="/cv"
+                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-cinema hover:bg-cinemaHover text-white font-semibold text-sm transition-all shadow-lg shadow-cinema/20 hover:-translate-y-0.5"
+              >
+                <Download size={15} /> Download CV
+              </Link>
+              <Link
+                to="/about"
+                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white/[0.07] hover:bg-white/[0.12] border border-white/[0.1] text-text font-semibold text-sm transition-all hover:-translate-y-0.5"
+              >
+                About Me
+              </Link>
+            </motion.div>
+          </motion.div>
+          <PhotoShuffle className="w-[70%] max-w-[300px] sm:max-w-[360px] lg:w-full lg:max-w-[420px]" />
+        </div>
+      </section>
+
       {/* ── PROJECTS ── */}
       <section id="projects" className="relative py-24 px-4 sm:px-6 scroll-mt-20">
         <div
@@ -194,47 +235,6 @@ export default function Home() {
               {item}
             </span>
           ))}
-        </div>
-      </section>
-
-      {/* ── INTRO BLURB ── */}
-      <section className="relative overflow-clip lg:min-h-[90vh] lg:flex lg:items-center lg:py-24">
-        <AboutBackdrop />
-        <div className="relative z-10 mx-auto grid w-full max-w-7xl items-center gap-16 px-4 pb-20 pt-24 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:gap-20 lg:py-0">
-          <motion.div
-            variants={stagger(0.08)}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true }}
-            className="order-last max-w-xl lg:order-none"
-          >
-            <motion.p variants={fadeUp} className="text-xs font-mono text-muted/70 tracking-widest uppercase mb-4">
-              About
-            </motion.p>
-            <motion.h2 variants={fadeUp} className="font-display font-bold text-3xl sm:text-4xl text-text mb-6 leading-tight">
-              Hi, I'm Mathew —<br />I build things that ship.
-            </motion.h2>
-            <motion.p variants={fadeUp} className="text-muted text-base sm:text-lg leading-relaxed mb-8">
-              Bristol-based full-stack engineer and AI developer with an MSc in Advanced Computer Science.
-              I build production AI-powered products end-to-end — from database schema through API layer
-              to polished React frontend. Currently open to remote engineering roles worldwide.
-            </motion.p>
-            <motion.div variants={fadeUp} className="flex flex-wrap gap-3">
-              <Link
-                to="/cv"
-                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-cinema hover:bg-cinemaHover text-white font-semibold text-sm transition-all shadow-lg shadow-cinema/20 hover:-translate-y-0.5"
-              >
-                <Download size={15} /> Download CV
-              </Link>
-              <Link
-                to="/about"
-                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white/[0.07] hover:bg-white/[0.12] border border-white/[0.1] text-text font-semibold text-sm transition-all hover:-translate-y-0.5"
-              >
-                About Me
-              </Link>
-            </motion.div>
-          </motion.div>
-          <PhotoShuffle />
         </div>
       </section>
 

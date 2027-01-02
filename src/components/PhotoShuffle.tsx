@@ -6,11 +6,6 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '')
 
 const photos = [
   {
-    src: `${base}/img/mathew-kadesh-street.jpg`,
-    alt: 'Mathew Kadesh on a city street at night, a leather jacket over his shoulder',
-    position: 'object-[50%_30%]',
-  },
-  {
     src: `${base}/img/mathew-kadesh-festive.webp`,
     alt: 'Mathew Kadesh smiling in a black suit in front of a Christmas tree',
     position: 'object-center',
@@ -19,6 +14,11 @@ const photos = [
     src: `${base}/img/mathew-kadesh-festive-side.webp`,
     alt: 'Mathew Kadesh in a black suit, laughing and looking to one side',
     position: 'object-center',
+  },
+  {
+    src: `${base}/img/mathew-kadesh-street.jpg`,
+    alt: 'Mathew Kadesh on a city street at night, a leather jacket over his shoulder',
+    position: 'object-[50%_30%]',
   },
 ]
 
@@ -34,7 +34,7 @@ const HOLD_MS = 3200
 const LIFT_MS = 380
 
 /** A pile of portraits that deals its front photo to the back every few seconds, or on tap. */
-export default function PhotoShuffle() {
+export default function PhotoShuffle({ className }: { className?: string }) {
   const ref = useRef<HTMLDivElement>(null)
   const inView = useInView(ref, { amount: 0.4 })
   const reduced = useReducedMotion()
@@ -57,7 +57,7 @@ export default function PhotoShuffle() {
   }, [inView, held, reduced, lifting, order, shuffle])
 
   return (
-    <div ref={ref} className="mx-auto w-[70%] max-w-[300px] sm:max-w-[360px] lg:w-full lg:max-w-[420px]">
+    <div ref={ref} className={cn('mx-auto', className)}>
       <button
         type="button"
         onClick={shuffle}

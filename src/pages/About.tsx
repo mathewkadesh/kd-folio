@@ -8,7 +8,7 @@ import {
 import { fadeUp, stagger } from '@/lib/motion'
 import { cn } from '@/lib/cn'
 import SectionGlow from '@/components/SectionGlow'
-import MediaSlot from '@/components/MediaSlot'
+import PhotoShuffle from '@/components/PhotoShuffle'
 import SkillBar from '@/components/SkillBar'
 import { skills, skillCategories, softSkills, type SkillCategory } from '@/data/skills'
 import { experience, education } from '@/data/experience'
@@ -62,11 +62,9 @@ export default function About() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col sm:flex-row gap-6 items-start sm:items-center p-6 rounded-2xl bg-surface border border-white/[0.08]"
+            className="flex flex-col lg:flex-row gap-6 items-start lg:items-center overflow-clip p-6 rounded-2xl bg-surface border border-white/[0.08]"
           >
-            <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden shrink-0 ring-2 ring-cinema/40 shadow-xl shadow-cinema/10 bg-surface2">
-              <MediaSlot id="about-avatar" className="w-full h-full" iconSize={28} />
-            </div>
+            <PhotoShuffle className="my-6 w-52 shrink-0 lg:mx-6 lg:w-60" />
             <div className="flex-1">
               <h1 className="font-display font-bold text-2xl sm:text-3xl text-text">Mathew Kadesh</h1>
               <p className="text-muted mt-1">Full-Stack Engineer · AI Developer</p>
