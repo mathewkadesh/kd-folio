@@ -84,6 +84,65 @@ export const projectDetails: Record<string, ProjectDetailData> = {
     duration: 'Ongoing',
   },
 
+  pourwell: {
+    slug: 'pourwell',
+    bannerMediaId: 'pourwell-banner',
+    screenshotIds: ['pourwell-screen1', 'pourwell-screen2', 'pourwell-screen3', 'pourwell-screen4'],
+    colorTheme: [
+      { name: 'Bar',    hex: '#1a100c' },
+      { name: 'Orange', hex: '#ff7a33' },
+      { name: 'White',  hex: '#ffffff' },
+    ],
+    stackGroups: [
+      { label: 'Frontend', items: ['JavaScript', 'HTML', 'CSS'] },
+      { label: 'Data',     items: ['Recipe parser', 'Calorie and allergen lookup', 'Local Storage progress'] },
+      { label: 'Testing',  items: ['Playwright'] },
+    ],
+    highlights: [
+      '135 drinks in eight courses, including 13 kinds of chai, each with its own photo.',
+      'Calories, allergens and alcohol units worked out from the measured ingredients, and updated when the milk is swapped.',
+      'Guided making mode with one step per screen and built-in timers.',
+      'Nine short lessons and photo quizzes, with progress saved on the device.',
+      'Filters for no alcohol, no dairy, under 150 kcal, country and drink type.',
+    ],
+    metrics: [
+      { label: 'Drinks',  value: '135' },
+      { label: 'Places',  value: '33' },
+      { label: 'Courses', value: '8' },
+      { label: 'Lessons', value: '9' },
+    ],
+    role: 'Product Developer',
+    client: 'Personal Product',
+    duration: 'Ongoing',
+  },
+
+  tussock: {
+    slug: 'tussock',
+    bannerMediaId: 'tussock-banner',
+    screenshotIds: ['tussock-screen1', 'tussock-screen2', 'tussock-screen3', 'tussock-screen4'],
+    colorTheme: [
+      { name: 'Aubergine', hex: '#3a1232' },
+      { name: 'Berry',     hex: '#97174f' },
+      { name: 'Mist',      hex: '#e6ebee' },
+      { name: 'Gold',      hex: '#f2c230' },
+    ],
+    stackGroups: [
+      { label: 'Frontend', items: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Zustand'] },
+      { label: '3D & Motion', items: ['Three.js', 'Motion'] },
+      { label: 'Payments', items: ['Stripe (test mode)'] },
+    ],
+    highlights: [
+      'Room finder for five UK house types, with width and length in centimetres or feet.',
+      'Interactive 3D room with labelled measurements, wall and floor colours, and a to-scale floor plan.',
+      'Filters for room size, colour, shape, rug size, price and pile, plus search and sorting.',
+      'Basket and stepped checkout with prices checked on the server, tested without real payments.',
+      'A concept in development: sample designs and prices, with no orders being taken.',
+    ],
+    role: 'Product Developer',
+    client: 'Personal Product',
+    duration: 'Ongoing',
+  },
+
   'halden-yard': {
     slug: 'halden-yard',
     bannerMediaId: 'halden-yard-banner',
