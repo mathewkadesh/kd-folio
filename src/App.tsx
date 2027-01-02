@@ -1,5 +1,5 @@
-import { lazy, Suspense } from 'react'
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { lazy, Suspense, useLayoutEffect } from 'react'
+import { Routes, Route, Navigate, useLocation, useNavigationType } from 'react-router-dom'
 import { motion, AnimatePresence, MotionConfig } from 'framer-motion'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
@@ -25,7 +25,18 @@ function PageLoader() {
   )
 }
 
+/** Open each page at the top. Back/forward and #section links keep their own position. */
+function useScrollToTop() {
+  const { pathname, hash } = useLocation()
+  const navigation = useNavigationType()
+  useLayoutEffect(() => {
+    if (navigation !== 'POP' && !hash) window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [pathname, hash, navigation])
+}
+
 export default function App() {
+  useScrollToTop()
+
   return (
     <MotionConfig reducedMotion="user">
     <div className="flex flex-col min-h-screen bg-ink">
