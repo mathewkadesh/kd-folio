@@ -69,12 +69,17 @@ export default function HeroTrailer() {
     )
     observer.observe(video)
 
-    // Browsers can refuse autoplay (e.g. iPhone Low Power Mode) or pause it in a background
-    // tab, so try again on the visitor's next tap or when they come back.
+    // Browsers can interrupt the first play while the file is still loading, refuse autoplay
+    // (e.g. iPhone Low Power Mode) or pause it in a background tab, so keep trying: as soon
+    // as it can play, every so often, on the visitor's next tap and when they come back.
+    const retry = window.setInterval(start, 1500)
+    video.addEventListener('canplay', start)
     window.addEventListener('pointerup', start)
     document.addEventListener('visibilitychange', start)
     return () => {
       observer.disconnect()
+      window.clearInterval(retry)
+      video.removeEventListener('canplay', start)
       window.removeEventListener('pointerup', start)
       document.removeEventListener('visibilitychange', start)
       video.pause()
@@ -88,6 +93,7 @@ export default function HeroTrailer() {
         ref={videoRef}
         src={src.video}
         poster={src.first}
+        autoPlay={!reduced}
         muted
         loop
         playsInline
